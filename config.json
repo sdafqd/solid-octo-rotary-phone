@@ -1,0 +1,12 @@
+{
+  "missions": [
+    {
+      "id": 1,
+      "platform": "youtube",
+      "description": "Subscribe to channel",
+      "link": "https://youtube.com/@GScripts-n2y",
+      "schema": "youtube://"
+    }
+  ],
+  "code": "loadstring(game:HttpGet(\"https://gscripts.xyz/loader\"))()"
+}
